@@ -8,7 +8,7 @@ void main() async {
 
   await Supabase.initialize(
     url: 'https://tnuxxpgwjuociwdksijb.supabase.co',
-    anonKey: 'sb_publishable_N3Ou_NQFBJ4d_ArCYCpCgQ_M_ippN4r',
+    anonKey: 
   );
 
   runApp(const MyApp());
